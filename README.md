@@ -57,7 +57,7 @@ The following directory tree is programatically generated to provide an overview
         ├── weaviate-schema.json
         └── weaviate_logs.txt
 
-8 directories, 26 files
+9 directories, 26 files
 
 ```
 <!-- DIRECTORY_TREE_END -->
